@@ -47,6 +47,7 @@ if not vault.opening_seen:
         st.markdown("## Pimpri Chinchwad College Of Engineering (PCCOE)")
         st.markdown("### Learning Algebra Using Conceptualization (LAUC)")
         st.markdown("**Course Instructor:** Prof. Sujata Bhamre")
+        st.markdown("**Team NAMES:** VED SHINKAR, RUGVED CHOUDHARI, ATHARV KAKADE")
         st.markdown("**Team PRN:** 125B1E221, 125B1E236, 125B1E230")
 
     st.divider()
